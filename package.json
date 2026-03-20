@@ -1,0 +1,26 @@
+{
+    "name": "trend-detector-server",
+    "version": "1.0.0",
+    "main": "index.js",
+    "license": "MIT",
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "nodemon index.js"
+    },
+    "dependencies": {
+        "body-parser": "^1.20.2",
+        "cors": "^2.8.6",
+        "dotenv": "^17.3.1",
+        "express": "^4.22.1",
+        "google-trends-api": "^4.9.2",
+        "lowdb": "^5.0.0",
+        "node-cron": "^3.0.3"
+    },
+    "devDependencies": {
+        "nodemon": "^2.0.22"
+    },
+    "description": "",
+    "keywords": [],
+    "author": "",
+    "type": "commonjs"
+}
